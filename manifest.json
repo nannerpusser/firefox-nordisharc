@@ -1,6 +1,6 @@
 {
   "manifest_version": 2,
-  "version": "1.0",
+  "version": "1.2",
   "name": "Nordish Arc Dark",
   "theme": {
     "images": {
@@ -31,6 +31,7 @@
       "frame_inactive": "rgb(60, 66, 76)",
       "icons_attention": "rgb(129, 161, 193)",
       "icons": "rgb(236, 239, 244)",
+      "ntp_card_background": "rgb(81, 87, 103)",
       "ntp_background": "rgb(60, 66, 76)",
       "ntp_text": "rgb(236, 239, 244)",
       "popup_border": "rgba(107, 135, 168, 0.79)",
@@ -59,6 +60,7 @@
   },
   "browser_specific_settings": {
     "gecko": {
+      "strict_min_version": "157.0",
       "id": "nordisharc@nanners"
     }
   }
